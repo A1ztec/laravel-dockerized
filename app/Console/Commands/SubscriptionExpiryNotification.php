@@ -35,7 +35,7 @@ class SubscriptionExpiryNotification extends Command
         foreach ($expired_customers as $customer) {
             Log::info("Found expired subscription for " . $customer->name);
             $expired_date = Carbon::createFromFormat('Y-m-d', $customer->subscription_end_date);
-            dispatch(new SendSubscriptionExpiredJob(customer: $customer, expired_date: $expired_date));
+            dispatch(new SendSubscriptionExpiredJob(customer: $customer, expired_date: $expired_date))->onQueue('emails');
         }
     }
 }
