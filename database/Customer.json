@@ -1,0 +1,39 @@
+{
+    "customers": [
+        {
+            "id": 1,
+            "name": "John Doe",
+            "subscription_end_date": "2024-12-31",
+            "created_at": "2024-01-01T00:00:00Z",
+            "updated_at": "2024-01-01T00:00:00Z"
+        },
+        {
+            "id": 2,
+            "name": "Jane Smith",
+            "subscription_end_date": "2025-06-30",
+            "created_at": "2024-02-15T00:00:00Z",
+            "updated_at": "2024-02-15T00:00:00Z"
+        },
+        {
+            "id": 3,
+            "name": "Alice Johnson",
+            "subscription_end_date": "2025-03-15",
+            "created_at": "2024-03-20T00:00:00Z",
+            "updated_at": "2024-03-20T00:00:00Z"
+        },
+        {
+            "id": 4,
+            "name": "Bob Brown",
+            "subscription_end_date": "2024-11-30",
+            "created_at": "2024-04-10T00:00:00Z",
+            "updated_at": "2024-04-10T00:00:00Z"
+        },
+        {
+            "id": 5,
+            "name": "Charlie Davis",
+            "subscription_end_date": "2025-01-20",
+            "created_at": "2024-05-05T00:00:00Z",
+            "updated_at": "2024-05-05T00:00:00Z"
+        }
+    ]
+}
